@@ -9,7 +9,7 @@
   "dependencies": {
     "@tesseract.js-data/eng": "1.0.0",
     "tesseract.js": "7.0.0",
-    "ws": "8.21.3"
+    "ws": "8.23.0"
   },
   "devDependencies": {
     "@electron/packager": "20.3.0",
